@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/hioraeriska/deduper36db-fresh2/rank.svg)
 ![reward](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/hioraeriska/deduper36db-fresh2/reward.svg)
 
-Entry for the make.fun bounty "Last-Line Deduper: fastest Node 22 dedup".
+Entry for the make.fun bounty [Last-Line Deduper: fastest Node 22 dedup](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133).
 `main.ts` reads the single file in `/input`, keeps each distinct line at its
 last occurrence in order of those last occurrences, byte-exactly, and writes
 the result to `/output`.
